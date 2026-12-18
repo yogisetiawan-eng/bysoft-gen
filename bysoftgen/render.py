@@ -33,3 +33,21 @@ def draw_nest(sheet, path, title=None):
         ax.set_title(title, loc="left", fontsize=9)
     fig.savefig(path, dpi=200, bbox_inches="tight")
     plt.close(fig)
+
+
+def draw_part(part, path, title=None):
+    """Plan view of one part with overall size, for checking a design by eye."""
+    w, h = part.size
+    fig, ax = plt.subplots(figsize=(6, max(2.5, 6 * h / max(w, 1) + 0.8)))
+    o = part.outer.sample(0.3)
+    ax.fill(o[:, 0], o[:, 1], color="#DCE5F0", ec="#1F3A5F", lw=0.9)
+    for hl in part.holes:
+        hs = hl.sample(0.2)
+        ax.fill(hs[:, 0], hs[:, 1], color="white", ec="#1F3A5F", lw=0.7)
+    ax.set_aspect("equal")
+    ax.margins(0.05)
+    ax.set_xlabel("X (mm)")
+    ax.set_ylabel("Y (mm)")
+    ax.set_title(title or f"{part.name}: {w:g} x {h:g} mm, {len(part.holes)} cut-outs", loc="left", fontsize=9)
+    fig.savefig(path, dpi=200, bbox_inches="tight")
+    plt.close(fig)

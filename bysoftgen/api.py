@@ -10,7 +10,7 @@ from .box_writer import Template, part_to_box
 from .dxf_import import read_dxf, write_dxf
 from .geometry import Contour, Part
 from .nest import nest, nest_report
-from .render import draw_nest
+from .render import draw_nest, draw_part
 
 PKG_DIR = Path(__file__).resolve().parent.parent
 DEFAULT_TEMPLATES = PKG_DIR / "templates"
@@ -95,7 +95,12 @@ def dxf_to_box(dxf_path, template, out_dir, **opts):
     tpl = _template(template)
     parts, report = load_parts(dxf_path)
     out_dir = Path(out_dir)
-    files = [part_to_box(p, tpl, out_dir / f"{p.name}.box", **opts) for p in parts]
+    files = []
+    for p in parts:
+        info = part_to_box(p, tpl, out_dir / f"{p.name}.box", **opts)
+        draw_part(p, out_dir / f"{p.name}.png")
+        info["preview"] = str(out_dir / f"{p.name}.png")
+        files.append(info)
     return dict(input_report=report, template=tpl.summary(), parts=files)
 
 
