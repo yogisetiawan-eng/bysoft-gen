@@ -221,8 +221,7 @@ s += [PageBreak(), p("7. Tool reference", H1),
              ["ChatGPT / claude.ai cannot connect", "Is the server running, the tunnel open, the host name in --allow-host, "
               "and the token in the address exactly right?"]],
             [55*mm, 119*mm]),
-      Spacer(1, 10),
-      p("Owner: Yose (Yogi). Code: github.com/yogisetiawan-eng/bysoft-gen (private).", SM)]
+]
 
 doc = SimpleDocTemplate("bysoftgen_user_guide.pdf", pagesize=A4, leftMargin=18*mm, rightMargin=18*mm,
                         topMargin=16*mm, bottomMargin=18*mm, title="bysoftgen user guide",
