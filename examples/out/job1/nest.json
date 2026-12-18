@@ -1,0 +1,1649 @@
+{
+  "template": {
+    "template": "AW5754_3mm_N2_ByAutonom3015.box",
+    "material": "AW5754",
+    "thickness_mm": 3.0,
+    "machine": "ByAutonom 3015",
+    "gas": "Nitrogen",
+    "rule_set": "ByAutonom_6000_AW5754_N2",
+    "nc_parameter_file": "BySmartFiber_L700_2000_AW5754_3_2.1_N2.PAR",
+    "density_kg_m3": 2700.0
+  },
+  "settings": {
+    "sheet_mm": [
+      3000.0,
+      1500.0
+    ],
+    "res_mm": 2.0,
+    "gap_mm": 5.0,
+    "margin_mm": 10.0,
+    "strategy": "left, rotations [0, 180]",
+    "strategies_tried": [
+      {
+        "strategy": "left, rotations [0, 90, 180, 270]",
+        "sheets": 1,
+        "unplaced": 0,
+        "placed_area_mm2": 3291759,
+        "last_sheet_used_mm": 2980.0
+      },
+      {
+        "strategy": "bottom, rotations [0, 90, 180, 270]",
+        "sheets": 1,
+        "unplaced": 0,
+        "placed_area_mm2": 3157624,
+        "last_sheet_used_mm": 2978.0
+      },
+      {
+        "strategy": "left, rotations [0, 180]",
+        "sheets": 1,
+        "unplaced": 0,
+        "placed_area_mm2": 3377117,
+        "last_sheet_used_mm": 2968.0
+      },
+      {
+        "strategy": "bottom, rotations [0, 180]",
+        "sheets": 1,
+        "unplaced": 0,
+        "placed_area_mm2": 3377117,
+        "last_sheet_used_mm": 2968.0
+      },
+      {
+        "strategy": "left, rotations [90, 270]",
+        "sheets": 1,
+        "unplaced": 0,
+        "placed_area_mm2": 3255177,
+        "last_sheet_used_mm": 2980.0
+      },
+      {
+        "strategy": "bottom, rotations [90, 270]",
+        "sheets": 1,
+        "unplaced": 0,
+        "placed_area_mm2": 3255177,
+        "last_sheet_used_mm": 2980.0
+      }
+    ],
+    "rotations": [
+      0,
+      90,
+      180,
+      270
+    ]
+  },
+  "part_files": [
+    {
+      "file": "examples/out/job1/parts/826650A.box",
+      "name": "826650A",
+      "size_mm": [
+        605.8,
+        194.946
+      ],
+      "holes": 5,
+      "effective_area_mm2": 58831.968,
+      "weight_kg": 0.4765
+    },
+    {
+      "file": "examples/out/job1/parts/bracket_150x90.box",
+      "name": "bracket_150x90",
+      "size_mm": [
+        150.0,
+        90.0
+      ],
+      "holes": 5,
+      "effective_area_mm2": 12194.055,
+      "weight_kg": 0.0988
+    }
+  ],
+  "sheets": [
+    {
+      "sheet": 1,
+      "size_mm": [
+        3000.0,
+        1500.0
+      ],
+      "parts": {
+        "826650A": 6,
+        "bracket_150x90": 248
+      },
+      "total": 254,
+      "min_gap_mm": 5.71,
+      "min_edge_mm": 10.0,
+      "utilisation_pct": 75.0,
+      "used_length_mm": 2968.0,
+      "placements": [
+        {
+          "part": "826650A",
+          "x": 10.0,
+          "y": 10.0,
+          "rotation": 0
+        },
+        {
+          "part": "826650A",
+          "x": 10.0,
+          "y": 164.0,
+          "rotation": 0
+        },
+        {
+          "part": "826650A",
+          "x": 10.0,
+          "y": 318.0,
+          "rotation": 0
+        },
+        {
+          "part": "826650A",
+          "x": 10.0,
+          "y": 472.0,
+          "rotation": 0
+        },
+        {
+          "part": "826650A",
+          "x": 10.0,
+          "y": 626.0,
+          "rotation": 0
+        },
+        {
+          "part": "826650A",
+          "x": 10.0,
+          "y": 780.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 10.0,
+          "y": 980.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 10.0,
+          "y": 1076.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 10.0,
+          "y": 1172.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 10.0,
+          "y": 1268.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 10.0,
+          "y": 1364.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 56.0,
+          "y": 882.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 166.0,
+          "y": 978.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 166.0,
+          "y": 1074.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 166.0,
+          "y": 1170.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 166.0,
+          "y": 1266.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 166.0,
+          "y": 1362.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 212.0,
+          "y": 882.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 322.0,
+          "y": 978.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 322.0,
+          "y": 1074.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 322.0,
+          "y": 1170.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 322.0,
+          "y": 1266.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 322.0,
+          "y": 1362.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 368.0,
+          "y": 882.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 478.0,
+          "y": 980.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 478.0,
+          "y": 1076.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 478.0,
+          "y": 1172.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 478.0,
+          "y": 1268.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 478.0,
+          "y": 1364.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 622.0,
+          "y": 10.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 622.0,
+          "y": 106.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 622.0,
+          "y": 202.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 622.0,
+          "y": 298.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 622.0,
+          "y": 394.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 622.0,
+          "y": 490.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 622.0,
+          "y": 586.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 622.0,
+          "y": 682.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 622.0,
+          "y": 778.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 622.0,
+          "y": 874.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 634.0,
+          "y": 970.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 634.0,
+          "y": 1066.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 634.0,
+          "y": 1162.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 634.0,
+          "y": 1258.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 634.0,
+          "y": 1354.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 778.0,
+          "y": 10.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 778.0,
+          "y": 106.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 778.0,
+          "y": 202.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 778.0,
+          "y": 298.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 778.0,
+          "y": 394.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 778.0,
+          "y": 490.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 778.0,
+          "y": 586.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 778.0,
+          "y": 682.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 778.0,
+          "y": 778.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 778.0,
+          "y": 874.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 790.0,
+          "y": 970.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 790.0,
+          "y": 1066.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 790.0,
+          "y": 1162.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 790.0,
+          "y": 1258.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 790.0,
+          "y": 1354.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 934.0,
+          "y": 10.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 934.0,
+          "y": 106.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 934.0,
+          "y": 202.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 934.0,
+          "y": 298.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 934.0,
+          "y": 394.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 934.0,
+          "y": 490.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 934.0,
+          "y": 586.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 934.0,
+          "y": 682.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 934.0,
+          "y": 778.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 934.0,
+          "y": 874.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 946.0,
+          "y": 970.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 946.0,
+          "y": 1066.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 946.0,
+          "y": 1162.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 946.0,
+          "y": 1258.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 946.0,
+          "y": 1354.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1090.0,
+          "y": 10.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1090.0,
+          "y": 106.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1090.0,
+          "y": 202.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1090.0,
+          "y": 298.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1090.0,
+          "y": 394.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1090.0,
+          "y": 490.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1090.0,
+          "y": 586.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1090.0,
+          "y": 682.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1090.0,
+          "y": 778.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1090.0,
+          "y": 874.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1102.0,
+          "y": 970.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1102.0,
+          "y": 1066.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1102.0,
+          "y": 1162.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1102.0,
+          "y": 1258.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1102.0,
+          "y": 1354.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1246.0,
+          "y": 10.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1246.0,
+          "y": 106.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1246.0,
+          "y": 202.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1246.0,
+          "y": 298.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1246.0,
+          "y": 394.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1246.0,
+          "y": 490.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1246.0,
+          "y": 586.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1246.0,
+          "y": 682.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1246.0,
+          "y": 778.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1246.0,
+          "y": 874.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1258.0,
+          "y": 970.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1258.0,
+          "y": 1066.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1258.0,
+          "y": 1162.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1258.0,
+          "y": 1258.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1258.0,
+          "y": 1354.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1402.0,
+          "y": 10.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1402.0,
+          "y": 106.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1402.0,
+          "y": 202.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1402.0,
+          "y": 298.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1402.0,
+          "y": 394.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1402.0,
+          "y": 490.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1402.0,
+          "y": 586.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1402.0,
+          "y": 682.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1402.0,
+          "y": 778.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1402.0,
+          "y": 874.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1414.0,
+          "y": 970.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1414.0,
+          "y": 1066.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1414.0,
+          "y": 1162.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1414.0,
+          "y": 1258.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1414.0,
+          "y": 1354.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1558.0,
+          "y": 10.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1558.0,
+          "y": 106.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1558.0,
+          "y": 202.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1558.0,
+          "y": 298.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1558.0,
+          "y": 394.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1558.0,
+          "y": 490.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1558.0,
+          "y": 586.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1558.0,
+          "y": 682.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1558.0,
+          "y": 778.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1558.0,
+          "y": 874.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1570.0,
+          "y": 970.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1570.0,
+          "y": 1066.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1570.0,
+          "y": 1162.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1570.0,
+          "y": 1258.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1570.0,
+          "y": 1354.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1714.0,
+          "y": 10.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1714.0,
+          "y": 106.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1714.0,
+          "y": 202.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1714.0,
+          "y": 298.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1714.0,
+          "y": 394.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1714.0,
+          "y": 490.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1714.0,
+          "y": 586.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1714.0,
+          "y": 682.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1714.0,
+          "y": 778.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1714.0,
+          "y": 874.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1726.0,
+          "y": 970.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1726.0,
+          "y": 1066.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1726.0,
+          "y": 1162.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1726.0,
+          "y": 1258.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1726.0,
+          "y": 1354.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1870.0,
+          "y": 10.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1870.0,
+          "y": 106.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1870.0,
+          "y": 202.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1870.0,
+          "y": 298.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1870.0,
+          "y": 394.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1870.0,
+          "y": 490.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1870.0,
+          "y": 586.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1870.0,
+          "y": 682.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1870.0,
+          "y": 778.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1870.0,
+          "y": 874.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1882.0,
+          "y": 970.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1882.0,
+          "y": 1066.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1882.0,
+          "y": 1162.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1882.0,
+          "y": 1258.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 1882.0,
+          "y": 1354.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2026.0,
+          "y": 10.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2026.0,
+          "y": 106.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2026.0,
+          "y": 202.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2026.0,
+          "y": 298.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2026.0,
+          "y": 394.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2026.0,
+          "y": 490.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2026.0,
+          "y": 586.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2026.0,
+          "y": 682.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2026.0,
+          "y": 778.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2026.0,
+          "y": 874.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2038.0,
+          "y": 970.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2038.0,
+          "y": 1066.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2038.0,
+          "y": 1162.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2038.0,
+          "y": 1258.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2038.0,
+          "y": 1354.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2182.0,
+          "y": 10.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2182.0,
+          "y": 106.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2182.0,
+          "y": 202.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2182.0,
+          "y": 298.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2182.0,
+          "y": 394.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2182.0,
+          "y": 490.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2182.0,
+          "y": 586.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2182.0,
+          "y": 682.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2182.0,
+          "y": 778.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2182.0,
+          "y": 874.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2194.0,
+          "y": 970.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2194.0,
+          "y": 1066.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2194.0,
+          "y": 1162.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2194.0,
+          "y": 1258.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2194.0,
+          "y": 1354.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2338.0,
+          "y": 10.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2338.0,
+          "y": 106.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2338.0,
+          "y": 202.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2338.0,
+          "y": 298.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2338.0,
+          "y": 394.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2338.0,
+          "y": 490.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2338.0,
+          "y": 586.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2338.0,
+          "y": 682.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2338.0,
+          "y": 778.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2338.0,
+          "y": 874.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2350.0,
+          "y": 970.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2350.0,
+          "y": 1066.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2350.0,
+          "y": 1162.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2350.0,
+          "y": 1258.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2350.0,
+          "y": 1354.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2494.0,
+          "y": 10.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2494.0,
+          "y": 106.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2494.0,
+          "y": 202.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2494.0,
+          "y": 298.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2494.0,
+          "y": 394.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2494.0,
+          "y": 490.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2494.0,
+          "y": 586.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2494.0,
+          "y": 682.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2494.0,
+          "y": 778.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2494.0,
+          "y": 874.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2506.0,
+          "y": 970.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2506.0,
+          "y": 1066.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2506.0,
+          "y": 1162.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2506.0,
+          "y": 1258.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2506.0,
+          "y": 1354.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2650.0,
+          "y": 10.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2650.0,
+          "y": 106.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2650.0,
+          "y": 202.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2650.0,
+          "y": 298.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2650.0,
+          "y": 394.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2650.0,
+          "y": 490.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2650.0,
+          "y": 586.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2650.0,
+          "y": 682.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2650.0,
+          "y": 778.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2650.0,
+          "y": 874.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2662.0,
+          "y": 970.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2662.0,
+          "y": 1066.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2662.0,
+          "y": 1162.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2662.0,
+          "y": 1258.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2662.0,
+          "y": 1354.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2806.0,
+          "y": 10.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2806.0,
+          "y": 106.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2806.0,
+          "y": 202.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2806.0,
+          "y": 298.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2806.0,
+          "y": 394.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2806.0,
+          "y": 490.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2806.0,
+          "y": 586.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2806.0,
+          "y": 682.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2806.0,
+          "y": 778.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2806.0,
+          "y": 874.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2818.0,
+          "y": 970.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2818.0,
+          "y": 1066.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2818.0,
+          "y": 1162.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2818.0,
+          "y": 1258.0,
+          "rotation": 0
+        },
+        {
+          "part": "bracket_150x90",
+          "x": 2818.0,
+          "y": 1354.0,
+          "rotation": 0
+        }
+      ]
+    }
+  ],
+  "unplaced": [],
+  "files": {
+    "sheets_dxf": [
+      "examples/out/job1/sheet_1.dxf"
+    ],
+    "previews": [
+      "examples/out/job1/sheet_1.png"
+    ]
+  }
+}
